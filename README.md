@@ -6,9 +6,6 @@
 🔹Conducted in depth research on actionable insights to support sales performance monitoring, customer analysis, product performance evaluation & making business responsible business decisions.
 
 
-# Project Purpose
-# This project is cundected by amazon sales analysis and find meaningful insights for business growth.
-
 # 📌 Key KPIs: 
 
 💰 Total Sales: 642.13M
