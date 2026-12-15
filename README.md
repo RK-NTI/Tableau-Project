@@ -6,6 +6,8 @@
 🔹Conducted in depth research on actionable insights to support sales performance monitoring, customer analysis, product performance evaluation & making business responsible business decisions.
 
 
+# Project Purpose
+
 # 📌 Key KPIs: 
 
 💰 Total Sales: 642.13M
