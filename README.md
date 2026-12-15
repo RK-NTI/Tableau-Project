@@ -7,6 +7,7 @@
 
 
 # Project Purpose
+# This project is cundected by amazon sales analysis and find meaningful insights for business growth.
 
 # 📌 Key KPIs: 
 
